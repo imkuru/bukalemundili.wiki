@@ -122,12 +122,6 @@ sınıf merhaba
 }
 
 
-
-
-
-
-Ekran Çıktısı:
- 
 	
 	Örnek 2:
 sınıf merhaba
@@ -138,8 +132,6 @@ sınıf merhaba
 		yaz("Isparta");
  	}
 }
-
-Ekran Çıktısı:
  
 Not: yaz fonksiyonu verileri yan yana yazar.
 
@@ -155,8 +147,6 @@ sınıf merhaba
 		yazA("Bukalemun ile merhaba dünya..");
  	}
 }
-
-Ekran Çıktısı:
  
 İmleç alt satırdadır.
 Örnek 2:
@@ -168,9 +158,6 @@ sınıf merhaba
 		yazA("Isparta");
  	}
 }
-
-Ekran Çıktısı:
- 
 
 Not: Her yazA fonksiyonu verileri yazdıktan sonra alt satıra geçer bir sonraki veriler yeni satıra yazılır.
 
@@ -231,8 +218,6 @@ sınıf klavyedenoku
  	}
 }
 
-Ekran Çıktısı:
- 
 
 Yukarıdaki örnekte sayı türünde bir değişken tanımlanıyor. Klavyeden okunan değer tür dönüşümü yapmadan doğrudan a değişkenine atanıyor. Sonrasında ekrana girilen sayının karesi yazdırılıyor.
 ** operatörü kendisinden önceki sayının üssünü hesaplar.
@@ -248,8 +233,6 @@ sınıf klavyedenoku
 		yaz("Girilen karakterin ascii kodu = ", ascii(c));	
  	}
 }
-
-Ekran Çıktısı:
  
 
 Örnekte oku() fonksiyonu bu sefer tek bir karakter okumuştur ve bu değer c değişkenine atanmıştır. Yaz fonksiyonu içindeki ascii(c) fonksiyonu ile de girilen karakterin ascii kodu ekrana yazdırılmıştır.
@@ -464,9 +447,6 @@ sınıf ehliyet
  	}
 }
 
-Ekran Çıktısı:
- 
-
 Yukarıdaki örnekte kullanıcının girdiği yaş bilgisi kontrol edilerek 18 den büyük ve eşit ise ekrana “Ehliyet alabilecek yaştasınız.” bilgisi yazdırılıyor.
 
 değilse
@@ -496,8 +476,6 @@ sınıf ehliyet
 			yaz("Ehliyet alamazsınız.");		
  	}
 }
-
-Ekran Çıktısı:
  
 
 Örnekte kullanıcının girdiği 15 değeri eğer ifadesindeki şartı sağlamadığı için değilse bölümü çalışmıştır.
@@ -517,8 +495,6 @@ sınıf pozitifnegatif
 			yaz("Girilen sayı pozitif.");		
  	}
 }
-
-Ekran Çıktısı:
  
 
 Örnekte kullanıcının girdiği sayının 0 (sıfırdan) küçük olup olmadığı kontrol ediliyor. 5 değeri 0 (sıfır) dan küçük olmadığı için değilse bölümü çalışmaktadır.
@@ -566,8 +542,6 @@ sınıf şartlıifadeler
 			yaz("Girilen not 0 - 100 arasında olmalıdır.");
  	}
 }
-
-Ekran Çıktısı:
  
 
 Örnekte girilen not bilgisi için tüm durumlar kontrol edilerek sonuç yazdırılmıştır. Eğer ifadelerine bağlı olan şartlardan herhangi birinin sağlanması durumunda diğer eğer ifadeleri kontrol edilmez. 
@@ -661,8 +635,6 @@ sınıf döngü
  	}
 }
 
-Ekran Çıktısı:
- 
 Yukarıdaki örnek incelendiğinde;
 sayı a		döngü değişkeni olarak a tanımlanıyor
 	döngünün başlangıç değeri
@@ -682,8 +654,6 @@ sınıf döngü
  	}
 }
 
-Ekran Çıktısı:
- 
 
 Örnekte başlangıç değeri 2, … ile bitiş değerinin dahil olduğu, 3 ile de sayma işleminin 3 er yapılacağı belirleniyor.
 
@@ -697,8 +667,6 @@ sınıf döngü
 			yazA(a);		
  	}
 }
-
-Ekran Çıktısı:
  
 
 Bu örnekte ise 20 den geriye 10’a kadar (10 dahil) 1 er sayılıyor.
@@ -723,8 +691,6 @@ sınıf asalsayılar
 		}		
 	}
 }	
-
-Ekran Çıktısı:
  
 Örnekte iç içe 2 adet say döngüsü oluşturularak asal sayıları bulan program kodları verilmiştir.
 
@@ -754,9 +720,6 @@ sınıf döngü
  	}
 }
 
-Ekran Çıktısı:
- 
-
 Örnekte şart a değişkeninin 10 dan küçük ve eşit olması durumudur. Döngünün her çalışmasında a değişkeninin değeri 1 arttırılarak şartın sağlanmadığı duruma kadar devam eder. Böylece 1 den 10 a kadar sayan bir döngü oluşturulabilir.
 
 Örnek 2: Klavyeden girilen sayının faktöriyelini hesaplayan program
@@ -777,8 +740,6 @@ yaz(“Sayının faktöriyeli..: ", sonuç, " dir");
 	}
 }
 
-Ekran Çıktısı:
- 
 
 Faktöriyel örneğinde klavyeden girilen sayının 1 den büyük olduğu durumlar için döngü oluşturuluyor. Döngünün her elemanı sonuç değeriyle çarpılarak tekrar sonuç değişkenine atanıyor. Döngü bitince klavyeden girilen sayıdan 1’e kadar tüm sayılar çarpılarak sonuç değişkenine atanıyor. 
 
@@ -804,7 +765,6 @@ sınıf sayıyaz
 	}
 }
 
-Ekran Çıktısı:
  
 Örnekte öncelikle kodlar çalıştırılıyor sonrasında şart kontrol ediliyor. Bunun kullanım amacı kodların en az bir defa çalışması istendiği durumlar olabilir.
 
@@ -823,8 +783,6 @@ sınıf sayıtoplam
 		yazA("1 den 10'a kadar olan sayıların toplamı = ", toplam, " dır.");
 	}
 }
-
-Ekran Çıktısı:
  
 
 Örnek 3: Şifre kontrol programı
@@ -841,8 +799,6 @@ sınıf şifrekontrol
 		yaz("Şifre Doğru");
 	}
 }	
-
-Ekran Çıktısı:
  
 Örnekte şifre girişi yapılmadan şifrenin doğruluk kontrolü yapılamayacağı için öncelikle şifre girişi yapılıyor sonrasında kontrol ediliyor. Şifre değişkeninin tekrarla döngüsü dışında tanımlanmasının nedeni kontrol işleminin kod bloğunun dışında yapılmasıdır.
 
@@ -868,8 +824,6 @@ sınıf döngüler
 		}
 	}
 }	
-
-Ekran Çıktısı:
  
 
 Örnekte a değişkeninin değeri 5 ile 10 arasında ise sonraki adıma geçiliyor. Yani devam komutundan sonraki kodlar çalıştırılmadan döngünün bir sonraki adımına geçiliyor. A değişkeninin değeri 15 olduğunda ise döngü tamamen bitiriliyor.
@@ -905,9 +859,6 @@ sınıf fonksiyondenemesi
 	}
 }	
 
-Ekran Çıktısı:
- 
-
 Örnek 1 de parametresi olmayan merhaba_yaz adında bir fonksiyon tanımlanıyor. Fonksiyonun herhangi bir parametresi olmadığı için fonksiyon adından sonra parantez açılıp kapanıyor. Fonksiyonu kullanmak için ise fonksiyon adını yazıp parantez açıp kapatmak yeterli.
 
 
@@ -925,12 +876,6 @@ sınıf kare_fonksiyonu
 		yazA(a**2);
 	}
 }
-
-
-
-
-Ekran Çıktısı:
- 
 
 Örnek 2 de kare_yaz adında bir fonksiyon tanımlanıyor. Bu fonksiyonun sayı türünde a adında bir parametresi var. Fonksiyon içinde bu a değişkeninin karesi alınıyor ve ekrana yazdırılıyor. Fonksiyonu çağırırken fonksiyon adı yazılarak parametrelere istenilen değer veriliyor.
 
@@ -991,9 +936,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
-
 Örnekte sabit olan pi sayısı bir fonksiyona hesaplatılarak (22/7) alınıyor.
 
 
@@ -1014,9 +956,6 @@ sınıf fonksiyonlar
 		yazA("işlemin sonucu: ", sonuç);
 	}
 }
-
-Ekran Çıktısı:
- 
 
 Örnekte fonksiyona parametre olarak gönderilen 4 sayısı x değişkenine, 1 sayısı y değişkenine atanır ve işlem hesaplanarak sonuç ekrana yazdırılır. Aynı işlem 6 ve 2 sayıları için tekrarlanır. 
 
@@ -1040,8 +979,7 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
+
 Örnekte 7 karakter uzunluğundaki “Bilişim” kelimesi uzunluk fonksiyonuyla hesaplanarak b değişkenine atanıyor. Sonrasında b değişkeninin değeri ekrana yazılıyor.
 
 
@@ -1066,8 +1004,6 @@ sınıf fonksiyonlar
 	}
 }	
 
-Ekran Çıktısı:
- 
 Örnekte 1 den 10’a kadar döngü oluşturuluyor. Döngünün her adımında 0 ile 50 arasında rastgele bir sayı üretilerek ekrana yazdırılıyor.
 
 Örnek 2: 20 ile 30 arasında rastgele 20 adet sayı üreten program.
@@ -1082,9 +1018,6 @@ sınıf fonksiyonlar
 		}
 	}
 }
-
-Ekran Çıktısı:
- 
 
 
 rastgeleV
@@ -1103,8 +1036,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 
 ondalık
@@ -1137,9 +1068,6 @@ sınıf fonksiyonlar
 
 
 
-Ekran Çıktısı:
- 
-
 
 tamsayı
 Virgüllü sayıların tam kısmını almak için kullanılır. 
@@ -1162,8 +1090,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 
 tarihsaat
@@ -1181,8 +1107,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 
 ascii
@@ -1200,9 +1124,6 @@ sınıf fonksiyonlar
 		yaz(x);
 	}
 }
-
-Ekran Çıktısı:
- 
 
 
 karakter
@@ -1222,9 +1143,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
-
 Örnek 2: Büyük küçük harf
 sınıf fonksiyonlar
 {
@@ -1240,7 +1158,7 @@ sınıf fonksiyonlar
 		}
 	}
 }
-Ekran Çıktısı:
+
  
 metinböl
 metin içerisinden istenen sayıda karakter almak için kullanılır.
@@ -1262,8 +1180,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 
 karekök
@@ -1282,9 +1198,6 @@ sınıf fonksiyonlar
 		yaz(s, " sayısının karekökü ", karekök(s), " dir.");
 	}
 }
-
-Ekran Çıktısı:
- 
 
 
 karakteral
@@ -1309,8 +1222,6 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 
 Tür Dönüştürme Fonksiyonları
@@ -1370,7 +1281,5 @@ sınıf fonksiyonlar
 	}
 }
 
-Ekran Çıktısı:
- 
 
 Örnekte yazA( "150,5" + 2 ); satırı ile metinsel ve sayısal ifade toplanamayacağından dolayı ekrana yan yana yazılıyor. yazA( vsayı("150,5") + 2 ); satırı ile ise metinsel ifade önce virgüllü sayıya çevrildiği için 2 ile toplanıp öyle ekrana yazılıyor.
